@@ -6,7 +6,7 @@ def send_email(message):
     port = 465
 
     username = "d.sampannon@gmail.com"
-    password = "phmf dnmq iodr tqen"
+    password = "MY P"
 
     receiver = "d.sampannon@gmail.com"
     context = ssl.create_default_context()
