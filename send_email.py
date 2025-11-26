@@ -5,10 +5,10 @@ def send_email(message):
     host = "smtp.gmail.com"
     port = 465
 
-    username = "d.sampannon@gmail.com"
+    username = "MY EMAIL.com"
     password = "MY P"
 
-    receiver = "d.sampannon@gmail.com"
+    receiver = "MY EMAIL.com"
     context = ssl.create_default_context()
 
     with smtplib.SMTP_SSL(host, port, context=context) as server:
